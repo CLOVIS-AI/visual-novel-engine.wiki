@@ -1,3 +1,5 @@
 Welcome to the visual-novel-engine wiki!
 
-This wiki will not contain documentation of the code, as it is already provided in the code as JavaDoc. Instead, you can find the documentation and tutorials on how to create your own story; you will be able to find tutorials on how to create your own program using this API, or best practices code for contributors.
+This wiki is separated in 2 parts;
+ - **How to extend the API**; for developpers who want to make their own program using this API,
+ - **How to write a story**; for writers who want to write a story.
